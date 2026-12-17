@@ -22,10 +22,10 @@ a{color:#0b5cad;word-break:break-all}
 <p>本ゲームは、利用者が自ら選んだときだけ視聴するリワード広告を表示します。広告は Google LLC の Google AdMob が提供し、広告の表示・効果測定・不正防止のために次の情報を処理する場合があります。</p>
 <table><thead><tr><th>項目</th><th>目的</th><th>処理者</th></tr></thead><tbody><tr><td>広告ID（Android 広告ID）、端末・アプリ情報（機種、OS バージョン、言語、アプリのバージョン）</td><td>広告の表示・測定・パーソナライズ広告</td><td>Google LLC</td></tr><tr><td>IP アドレスから推定したおおよその位置</td><td>地域に合わせた広告・不正防止</td><td>Google LLC</td></tr><tr><td>広告の操作・エラー記録</td><td>測定・品質改善</td><td>Google LLC</td></tr></tbody></table>
 <p>Google による処理は、Google プライバシーポリシー（<a href="https://policies.google.com/privacy）および「Google">https://policies.google.com/privacy）および「Google</a> のサービスを使用するサイトやアプリから収集した情報の Google による使用」（<a href="https://policies.google.com/technologies/partner-sites）に従います。">https://policies.google.com/technologies/partner-sites）に従います。</a><br>これらの情報は国外（米国など Google のデータセンター）へ移転され処理される場合があります。</p>
-<h2>2-1. 利用統計とリモート設定（第三者による処理）</h2>
+<h2>2-1. 利用統計・エラー記録・リモート設定（第三者による処理）</h2>
 <p>本ゲームの改善のため、Google LLC の Firebase アナリティクスで利用統計を収集します。氏名・連絡先・ランキング名は送信しません。</p>
-<table><thead><tr><th>項目</th><th>目的</th><th>処理者</th></tr></thead><tbody><tr><td>アプリインスタンス ID（インストールごとのランダムな値）、端末・アプリ情報（機種、OS バージョン、言語、アプリのバージョン、国）</td><td>利用者数・再訪の計測</td><td>Google LLC</td></tr><tr><td>プレイ記録（走りの開始・終了、距離・時間、倒れた原因、倒したボスの数、選んだ忍者、リワード広告を見たか）</td><td>難易度と面白さの改善</td><td>Google LLC</td></tr></tbody></table>
-<p>Firebase Remote Config はゲームのルール設定値の取得にのみ使います。統計は Firebase の保存期間（最長14か月）の後に削除され、国外（米国など Google のデータセンター）で処理されることがあります。<br>Google による処理は Google プライバシーポリシー（<a href="https://policies.google.com/privacy）に従います。">https://policies.google.com/privacy）に従います。</a></p>
+<table><thead><tr><th>項目</th><th>目的</th><th>処理者</th></tr></thead><tbody><tr><td>アプリインスタンス ID（インストールごとのランダムな値）、端末・アプリ情報（機種、OS バージョン、言語、アプリのバージョン、国）</td><td>利用者数・再訪の計測</td><td>Google LLC</td></tr><tr><td>プレイ記録（走りの開始・終了、距離・時間、倒れた原因、倒したボスの数、選んだ忍者、リワード広告を見たか）</td><td>難易度と面白さの改善</td><td>Google LLC</td></tr><tr><td>エラー記録（アプリが止まったり落ちたりしたときのエラー内容・コード位置、機種、OS・アプリのバージョン、インストールごとのランダムな ID）— Firebase Crashlytics</td><td>不具合の修正</td><td>Google LLC</td></tr></tbody></table>
+<p>Firebase Remote Config はゲームのルール設定値の取得にのみ使います。統計は Firebase の保存期間（最長14か月）、エラー記録は90日の後に削除され、国外（米国など Google のデータセンター）で処理されることがあります。<br>Google による処理は Google プライバシーポリシー（<a href="https://policies.google.com/privacy）に従います。">https://policies.google.com/privacy）に従います。</a></p>
 <h2>3. 同意（欧州経済領域・英国・スイス）と米国州法</h2>
 <p>欧州経済領域・英国・スイスにお住まいの場合、パーソナライズ広告の表示前に Google の同意メッセージ（User Messaging Platform）で同意を求めます。選択は本ゲームの設定「プライバシーと広告」からいつでも変更できます。同意がない場合は、パーソナライズされない広告または限定的な広告のみ表示されます。<br>米国の州法（カリフォルニア州など）が適用される場合も、同じ設定から広告のための個人情報の「販売」「共有」をオプトアウトできます。</p>
 <p>端末の設定（設定 → Google → 広告）で、広告IDのリセット・削除やパーソナライズ広告の無効化も行えます。</p>
